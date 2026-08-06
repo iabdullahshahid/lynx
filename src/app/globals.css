@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --brand: #2563eb;
+  --brand-name: #042a75;
+}
+
+.dark {
+  --background: #0b1220;
+  --surface: #111827;
+  --ink: #f8fafc;
+  --brand: #3b82f6;
+  --brand-name: #7eb0ff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-dark: #111827;
+  --color-ink: var(--ink);
+  --color-brand: var(--brand);
+  --color-brand-name: var(--brand-name);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+@keyframes modal-rise {
+  from {
+    opacity: 0;
+    transform: translateY(1rem) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-in {
+  animation: modal-rise 0.22s ease-out;
+}
