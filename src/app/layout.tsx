@@ -19,7 +19,24 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: SITE.title,
   description: SITE.description,
+  openGraph: {
+    title: "Lynx",
+    description: "Explain your code with AI",
+    url: "https://lynx.algoriphy.com",
+    siteName: "Lynx",
+    images: [
+      {
+        url: "https://lynx.algoriphy.com/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Lynx",
+      },
+    ],
+    type: "website",
+  },
 };
+
+
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
