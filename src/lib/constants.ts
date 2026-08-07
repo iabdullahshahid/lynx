@@ -4,7 +4,7 @@ export const SITE = {
   title: "LYNX — AI Code Explainer",
   description:
     "Paste any code snippet and get a clear explanation, bugs, complexity, and suggested fixes — powered by Gemini.",
-  demoUrl: "https://YOUR_DEMO_URL",
+  demoUrl: "https://lynx.algoriphy.com/",
   email: "ashahid.dev@gmail.com",
 } as const;
 

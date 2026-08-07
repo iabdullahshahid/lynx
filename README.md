@@ -20,8 +20,7 @@ LYNX turns any code snippet into a clear explanation — with bugs, complexity, 
 
 ## Live demo
 
-> **[Open the live demo](https://YOUR_DEMO_URL)**  
-> Replace `YOUR_DEMO_URL` in this README (and in `src/lib/constants.ts` → `SITE.demoUrl`) after you deploy.
+> **[Open the live demo](https://lynx.algoriphy.com/)**  
 
 Or run locally and open [http://localhost:3000](http://localhost:3000).
 
